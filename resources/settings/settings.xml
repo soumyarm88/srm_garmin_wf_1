@@ -22,4 +22,8 @@
         <settingConfig type="boolean" />
     </setting>
 
+    <setting propertyKey="@Properties.Use24HourClock" title="@Strings.TwentyFourHourClockTitle">
+        <settingConfig type="boolean" />
+    </setting>
+
 </settings>

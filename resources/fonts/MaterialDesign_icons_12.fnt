@@ -1,0 +1,42 @@
+info face="Material Design Icons" size=-12 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=0,0 outline=0
+common lineHeight=12 base=11 scaleW=128 scaleH=64 pages=1 packed=0 alphaChnl=0 redChnl=4 greenChnl=4 blueChnl=4
+page id=0 file="MaterialDesign_icons_12_0.png"
+chars count=38
+char id=983072 x=23    y=11    width=11    height=11    xoffset=1     yoffset=0     xadvance=12    page=0  chnl=15
+char id=983075 x=24    y=0     width=11    height=11    xoffset=1     yoffset=0     xadvance=12    page=0  chnl=15
+char id=983106 x=12    y=56    width=7     height=7     xoffset=3     yoffset=3     xadvance=12    page=0  chnl=15
+char id=983107 x=19    y=56    width=7     height=7     xoffset=3     yoffset=3     xadvance=12    page=0  chnl=15
+char id=983109 x=45    y=0     width=9     height=9     xoffset=2     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983117 x=44    y=41    width=9     height=9     xoffset=2     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983124 x=54    y=0     width=8     height=9     xoffset=2     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983131 x=26    y=56    width=7     height=7     xoffset=3     yoffset=3     xadvance=12    page=0  chnl=15
+char id=983132 x=59    y=19    width=7     height=7     xoffset=3     yoffset=3     xadvance=12    page=0  chnl=15
+char id=983133 x=51    y=29    width=9     height=9     xoffset=2     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983195 x=0     y=0     width=12    height=12    xoffset=0     yoffset=1     xadvance=12    page=0  chnl=15
+char id=983198 x=0     y=24    width=12    height=11    xoffset=0     yoffset=1     xadvance=12    page=0  chnl=15
+char id=983215 x=52    y=19    width=7     height=10    xoffset=3     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983467 x=12    y=45    width=10    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=983608 x=52    y=9     width=8     height=10    xoffset=2     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983761 x=33    y=53    width=10    height=10    xoffset=1     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983772 x=34    y=11    width=10    height=9     xoffset=1     yoffset=2     xadvance=12    page=0  chnl=15
+char id=983886 x=44    y=9     width=8     height=11    xoffset=2     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984324 x=35    y=0     width=10    height=9     xoffset=1     yoffset=2     xadvance=12    page=0  chnl=15
+char id=984325 x=34    y=33    width=10    height=9     xoffset=1     yoffset=2     xadvance=12    page=0  chnl=15
+char id=984335 x=53    y=38    width=7     height=11    xoffset=3     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984451 x=44    y=29    width=7     height=12    xoffset=3     yoffset=0     xadvance=12    page=0  chnl=15
+char id=984464 x=0     y=57    width=12    height=7     xoffset=1     yoffset=3     xadvance=12    page=0  chnl=15
+char id=984465 x=32    y=44    width=12    height=9     xoffset=1     yoffset=2     xadvance=12    page=0  chnl=15
+char id=984466 x=11    y=12    width=12    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984467 x=12    y=0     width=12    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984468 x=0     y=12    width=11    height=12    xoffset=0     yoffset=0     xadvance=12    page=0  chnl=15
+char id=984469 x=12    y=34    width=11    height=11    xoffset=0     yoffset=0     xadvance=12    page=0  chnl=15
+char id=984470 x=0     y=35    width=12    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984471 x=0     y=46    width=12    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984472 x=12    y=23    width=12    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984473 x=24    y=22    width=9     height=11    xoffset=2     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984477 x=23    y=34    width=11    height=10    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984478 x=43    y=53    width=10    height=10    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=984846 x=33    y=22    width=9     height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=986618 x=22    y=45    width=10    height=11    xoffset=1     yoffset=1     xadvance=12    page=0  chnl=15
+char id=987837 x=42    y=20    width=10    height=9     xoffset=1     yoffset=2     xadvance=12    page=0  chnl=15
+char id=988171 x=62    y=0     width=6     height=13    xoffset=3     yoffset=0     xadvance=12    page=0  chnl=15

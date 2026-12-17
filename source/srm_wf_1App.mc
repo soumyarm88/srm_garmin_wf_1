@@ -1,11 +1,13 @@
 import Toybox.Application;
 import Toybox.Lang;
 import Toybox.WatchUi;
+using AppSettings;
 
 class srm_wf_1App extends Application.AppBase {
 
     function initialize() {
         AppBase.initialize();
+        AppSettings.load();
     }
 
     // onStart() is called on application start up
@@ -23,6 +25,7 @@ class srm_wf_1App extends Application.AppBase {
 
     // New app settings have been received so trigger a UI update
     function onSettingsChanged() as Void {
+        AppSettings.load();
         WatchUi.requestUpdate();
     }
 

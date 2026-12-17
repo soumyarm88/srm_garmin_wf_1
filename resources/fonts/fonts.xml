@@ -1,0 +1,36 @@
+<fonts>
+    <!-- Material Design Icons (MIP: sharp 1-bit rendering) -->
+    <font id="Icons08" filename="MaterialDesign_icons_08.fnt" antialias="false" />
+    <font id="Icons10" filename="MaterialDesign_icons_10.fnt" antialias="false" />
+    <font id="Icons12" filename="MaterialDesign_icons_12.fnt" antialias="false" />
+    <font id="Icons14" filename="MaterialDesign_icons_14.fnt" antialias="false" />
+    <font id="Icons16" filename="MaterialDesign_icons_16.fnt" antialias="false" />
+    <font id="Icons18" filename="MaterialDesign_icons_18.fnt" antialias="false" />
+    <font id="Icons20" filename="MaterialDesign_icons_20.fnt" antialias="false" />
+    <font id="Icons22" filename="MaterialDesign_icons_22.fnt" antialias="false" />
+    <font id="Icons24" filename="MaterialDesign_icons_24.fnt" antialias="false" />
+
+    <!-- Small Fonts: Full Character Set (Labels & Data Fields) -->
+    <font id="Ubuntu08"  filename="Ubuntu_font_08.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu10"  filename="Ubuntu_font_10.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu12"  filename="Ubuntu_font_12.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu14"  filename="Ubuntu_font_14.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu16"  filename="Ubuntu_font_16.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu18"  filename="Ubuntu_font_18.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu20"  filename="Ubuntu_font_20.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu22"  filename="Ubuntu_font_22.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="Ubuntu24"  filename="Ubuntu_font_24.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono08"  filename="UbuntuMono_font_08.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono10"  filename="UbuntuMono_font_10.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono12"  filename="UbuntuMono_font_12.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono14"  filename="UbuntuMono_font_14.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono16"  filename="UbuntuMono_font_16.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono18"  filename="UbuntuMono_font_18.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono20"  filename="UbuntuMono_font_20.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono22"  filename="UbuntuMono_font_22.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+    <font id="UbuntuMono24"  filename="UbuntuMono_font_24.fnt"  filter="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 :,./|%+-~!°" antialias="false" />
+
+    <!-- Large Fonts: Numbers & Basic Symbols For Large Clock Display -->
+    <!-- font id="XXX40" filename="XXX_font_40.fnt" filter="0123456789:" antialias="false" -->
+    <!-- font id="XXX48" filename="XXX_font_48.fnt" filter="0123456789:" antialias="false" -->
+</fonts>

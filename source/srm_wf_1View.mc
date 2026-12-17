@@ -1,8 +1,7 @@
-import Toybox.Application;
 import Toybox.Graphics;
-import Toybox.Lang;
 import Toybox.System;
 import Toybox.WatchUi;
+using AppSettings;
 
 class srm_wf_1View extends WatchUi.WatchFace {
 
@@ -12,7 +11,7 @@ class srm_wf_1View extends WatchUi.WatchFace {
 
     // Load your resources here
     function onLayout(dc as Dc) as Void {
-        setLayout(Rez.Layouts.WatchFace(dc));
+        // Intentionally empty: all rendering uses dc directly in onUpdate(dc)
     }
 
     // Called when this View is brought to the foreground. Restore
@@ -23,31 +22,13 @@ class srm_wf_1View extends WatchUi.WatchFace {
 
     // Update the view
     function onUpdate(dc as Dc) as Void {
-        // Get the current time and format it correctly
-        var timeFormat = "$1$:$2$";
-        var clockTime = System.getClockTime();
-        var hours = clockTime.hour;
-        if (!System.getDeviceSettings().is24Hour) {
-            if (hours > 12) {
-                hours = hours - 12;
-            } else if (hours == 0) {
-                hours = 12;
-            }
-        } else {
-            if (Application.Properties.getValue("UseMilitaryFormat")) {
-                timeFormat = "$1$$2$";
-                hours = hours.format("%02d");
-            }
-        }
-        var timeString = Lang.format(timeFormat, [hours, clockTime.min.format("%02d")]);
+        var ct = System.getClockTime();
 
-        // Update the view
-        var view = View.findDrawableById("TimeLabel") as Text;
-        view.setColor(Application.Properties.getValue("ForegroundColor") as Number);
-        view.setText(timeString);
+        dc.setColor(AppSettings.mDefaultFg, AppSettings.mBgColor);
+        dc.clear();
 
-        // Call the parent onUpdate function to redraw the layout
-        View.onUpdate(dc);
+        Fenix6SPro.renderClock(dc, ct);
+        Fenix6SPro.renderTimezone(dc, ct);
     }
 
     // Called when this View is removed from the screen. Save the
