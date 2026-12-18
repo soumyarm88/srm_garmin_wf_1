@@ -13,6 +13,7 @@ module AppSettings {
     var mFontClock;;
     var mUseMilitaryFormat;
     var mUse24HourClock;
+    var flagIndia;
 
     function load() {
         mFgColor = fromOrDefault(
@@ -55,6 +56,7 @@ module AppSettings {
             Lang.Boolean,
             false
         );
+        flagIndia = WatchUi.loadResource(Rez.Drawables.IndiaFlag);
     }
 
     // Type-safe declarative fallback: returns val only if non-null and of expectedType

@@ -55,6 +55,17 @@ class DateTimeUtils {
         return (label != null) ? label : ("UTC" + (offsetSec / 3600));
     }
 
+    static function formatIndiaTimeString() as String {
+        // IST is permanently UTC + 5 hours 30 minutes (19,800 seconds)
+        var istMoment = Time.now().add(new Time.Duration(19800)); 
+
+        // Extract time components using utcInfo() so local timezone isn't applied
+        var istInfo = Gregorian.utcInfo(istMoment, Time.FORMAT_SHORT);
+
+        // 12-hour clock format is ignored to avoid the need of showing AM/PM.
+        return Lang.format("$1$:$2$", [istInfo.hour.format("%02d"), istInfo.min.format("%02d")]);
+    }
+
     static function getDateFields(today as Time.Moment) as Dictionary {
         var todayInfo = Gregorian.info(today, Time.FORMAT_MEDIUM);
         var startOfYear = Gregorian.moment({:year => todayInfo.year, :month => 1, :day => 1});

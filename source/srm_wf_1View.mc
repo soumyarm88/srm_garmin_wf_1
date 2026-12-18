@@ -31,6 +31,8 @@ class srm_wf_1View extends WatchUi.WatchFace {
 
         Fenix6SPro.renderClock(dc, ct);
         Fenix6SPro.renderDate(dc, today);
+        Fenix6SPro.renderIndiaTime(dc);
+        Fenix6SPro.renderLines(dc);
     }
 
     // Called when this View is removed from the screen. Save the

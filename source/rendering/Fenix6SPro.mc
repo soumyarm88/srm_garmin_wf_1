@@ -39,10 +39,23 @@ class Fenix6SPro {
 
         DrawingHelper.drawText(dc, 6, 86, AppSettings.mFontUbuntuMono14, dateFields[:weekOfYear]+"/"+dateFields[:weeksInYear],
             Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER, 
-            Graphics.COLOR_WHITE, Graphics.COLOR_DK_GRAY);
+            Graphics.COLOR_WHITE, Graphics.COLOR_LT_GRAY);
 
         DrawingHelper.drawText(dc, 234, 86, AppSettings.mFontUbuntuMono14, dateFields[:dayOfYear]+"/"+dateFields[:daysInYear],
             Graphics.TEXT_JUSTIFY_RIGHT | Graphics.TEXT_JUSTIFY_VCENTER, 
-            Graphics.COLOR_WHITE, Graphics.COLOR_DK_GRAY);
+            Graphics.COLOR_WHITE, Graphics.COLOR_LT_GRAY);
+    }
+
+    static function renderIndiaTime(dc) {
+        dc.drawBitmap(10, 146, AppSettings.flagIndia);
+        var timeInIndia = DateTimeUtils.formatIndiaTimeString();
+        DrawingHelper.drawText(dc, 30, 150, AppSettings.mFontUbuntuMono14, timeInIndia,
+            Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER, 
+            Graphics.COLOR_WHITE, null);
+    }
+
+    static function renderLines(dc) {
+        DrawingHelper.drawHorizontalLine(dc, 80, null, null);
+        DrawingHelper.drawHorizontalLine(dc, 160, null, null);
     }
 }
