@@ -23,12 +23,14 @@ class srm_wf_1View extends WatchUi.WatchFace {
     // Update the view
     function onUpdate(dc as Dc) as Void {
         var ct = System.getClockTime();
+        //var now = Time.now();
+        var today = Time.today();
 
-        dc.setColor(AppSettings.mDefaultFg, AppSettings.mBgColor);
+        dc.setColor(AppSettings.mFgColor, AppSettings.mBgColor);
         dc.clear();
 
         Fenix6SPro.renderClock(dc, ct);
-        Fenix6SPro.renderTimezone(dc, ct);
+        Fenix6SPro.renderDate(dc, today);
     }
 
     // Called when this View is removed from the screen. Save the

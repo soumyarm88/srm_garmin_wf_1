@@ -5,15 +5,17 @@ import Toybox.Lang;
 
 module AppSettings {
     // Declared without initializers (default to null until load() runs)
-    var mDefaultFg;
+    var mFgColor;
     var mBgColor;
-    var mBaseFont;
-    var mTimeFont;
+    var mFontUbuntuMono14;
+    var mFontUbuntuMono16;
+    var mFontUbuntuMono18;
+    var mFontClock;;
     var mUseMilitaryFormat;
     var mUse24HourClock;
 
     function load() {
-        mDefaultFg = fromOrDefault(
+        mFgColor = fromOrDefault(
             Properties.getValue("ForegroundColor"),
             Lang.Number,
             Graphics.COLOR_WHITE
@@ -23,12 +25,22 @@ module AppSettings {
             Lang.Number,
             Graphics.COLOR_BLACK
         );
-        mBaseFont = fromOrDefault(
-            WatchUi.loadResource(Rez.Fonts.Ubuntu14),
+        mFontUbuntuMono14 = fromOrDefault(
+            WatchUi.loadResource(Rez.Fonts.UbuntuMono14),
+            WatchUi.FontResource,
+            Graphics.FONT_XTINY
+        );
+        mFontUbuntuMono16 = fromOrDefault(
+            WatchUi.loadResource(Rez.Fonts.UbuntuMono16),
             WatchUi.FontResource,
             Graphics.FONT_TINY
         );
-        mTimeFont = fromOrDefault(
+        mFontUbuntuMono18 = fromOrDefault(
+            WatchUi.loadResource(Rez.Fonts.UbuntuMono18),
+            WatchUi.FontResource,
+            Graphics.FONT_TINY
+        );
+        mFontClock = fromOrDefault(
             null,
             WatchUi.FontResource,
             Graphics.FONT_SYSTEM_NUMBER_HOT
